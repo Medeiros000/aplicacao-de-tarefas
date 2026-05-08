@@ -184,8 +184,9 @@ Este projeto é de código aberto para fins educacionais.
 
 ## 👤 Autor
 
+**Desenvolvido com ❤️ por [jrmedeiros.dev](mailto:jrmedeiros.dev@gmail.com)**
+
 Desenvolvido como parte do Desafio 2 - Trilha React DevStart
 
 ---
 
-**Desenvolvido com ❤️ usando React**
